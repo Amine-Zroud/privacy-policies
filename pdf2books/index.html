@@ -22,13 +22,14 @@
 <main>
 <section id="en" lang="en">
 <h1>PDF2Books – Privacy Policy</h1>
-<p><em>Last updated: December 5, 2026</em></p>
+<p><em>Last updated: December 8, 2026</em></p>
 <p>PDF2Books ("the app") is developed by Amine Zroud ("we"). This policy explains what happens to your information when you use the app. In short: <strong>we do not collect, receive or sell any of your data.</strong></p>
 <h2>1. Data that stays on your device</h2>
 <p>The PDFs you import, their covers, your reading position, bookmarks, highlights, handwriting, notes, shelves, settings and reading statistics are stored <strong>only on your device</strong>, inside the app's private storage. We have no server and never receive this information.</p>
 <p>Text-to-speech ("read aloud") uses the speech engine installed on your device. The text of the page is passed to that engine on your device; the app does not send it anywhere.</p>
-<h2>2. Google Drive sync (optional)</h2>
-<p>Sync is off until you choose <strong>Settings → Google Drive sync → Connect Google account</strong>. When you connect:</p>
+<h2>2. Cloud sync and backup (optional)</h2>
+<h3>Google Drive</h3>
+<p>Sync is off until you choose <strong>Settings → Cloud sync &amp; backup → Choose where to sync → Google Drive</strong>. When you connect:</p>
 <ul><li>The app asks Google for permission to use these scopes:
 <ul><li><code>drive.file</code> – create and read <strong>only the files this app creates</strong> in your Drive (the "PDF2Books" folder and the PDFs it uploads). The app cannot see your other Drive files.
 </li><li><code>drive.appdata</code> – store one file (<code>library.json</code>) in the app's hidden folder in your Drive. It contains your library information (book titles, shelves, reading positions, bookmarks, highlights, handwriting, notes, book settings and reading statistics) so your other devices can sync it.
@@ -38,6 +39,15 @@
 </li><li>Google processes this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
 </li></ul>
 <p>PDF2Books' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data obtained from Google APIs is used only to provide the sync feature you turned on; it is not used for advertising, not sold, and not read by humans.</p>
+<h3>Other providers (optional)</h3>
+<p>Instead of Google Drive you can choose Dropbox, OneDrive, Nextcloud, OpenCloud, ownCloud or another WebDAV server, an SFTP server, or a folder on your device. Only one is used at a time, and only after you connect it in <strong>Settings → Cloud sync &amp; backup</strong>.</p>
+<ul><li>Your books and the same library file go <strong>directly from your device to the service or server you chose</strong>, over an encrypted connection (HTTPS or SSH). They are never sent to us.
+</li><li>Dropbox and OneDrive: you sign in on the provider's own page in your browser; the app never sees your password and only gets access to its own private "app folder".
+</li><li>Your login details (passwords, app passwords, access tokens, SSH keys, Cloudflare Access service tokens) are stored <strong>only on your device</strong>, encrypted with a key held in the Android Keystore. They are excluded from Android backups and are sent only to the service or server you connected.
+</li><li>Those services and servers process your data under their own terms and privacy policies (for your own server, that is you or its operator).
+</li></ul>
+<h3>Backups</h3>
+<p><strong>Backup &amp; restore</strong> creates one file with your library information and, if you choose, your PDFs. You choose where it is saved: a file on your device, or the cloud you connected. Weekly automatic backups are off until you turn them on. Restoring adds the backup to your library and deletes nothing.</p>
 <h2>3. What we don't do</h2>
 <ul><li>No advertising and no advertising identifiers.
 </li><li>No analytics, tracking or crash-reporting SDKs.
@@ -48,7 +58,7 @@
 <p>If Android backup is enabled on your device, Android may include the app's data in your device backup to your own Google account, as it does for other apps. This is controlled by your device settings.</p>
 <h2>5. Deleting your data</h2>
 <ul><li><strong>Delete a book</strong> in the app: it is removed from your device and, if sync is on, from your Drive folder (moved to the Drive trash) and from your other devices.
-</li><li><strong>Disconnect Google</strong> (Settings → Google Drive sync → Disconnect): the app's access is revoked. Your files in Drive stay until you delete them.
+</li><li><strong>Disconnect Google</strong> (Settings → Cloud sync &amp; backup → Disconnect): the app's access is revoked and, for any provider, the app forgets your login details. Your files in the cloud stay until you delete them.
 </li><li><strong>Remove everything in Drive</strong>: delete the "PDF2Books" folder, and delete the app's hidden data in Google Drive → Settings → Manage apps → PDF2Books → Delete hidden app data.
 </li><li><strong>Uninstall the app</strong> or clear its storage to remove all data from the device.
 </li></ul>
@@ -61,13 +71,14 @@
 </section>
 <section id="ar" lang="ar" dir="rtl">
 <h1>PDF2Books – سياسة الخصوصية</h1>
-<p><em>آخر تحديث: 5 ديسمبر 2026</em></p>
+<p><em>آخر تحديث: 8 ديسمبر 2026</em></p>
 <p>طوّر تطبيق PDF2Books («التطبيق») أمين زرود («نحن»). توضح هذه السياسة ما يحدث لمعلوماتك عند استخدام التطبيق. باختصار: <strong>نحن لا نجمع بياناتك ولا نتلقاها ولا نبيعها.</strong></p>
 <h2>1. بيانات تبقى على جهازك</h2>
 <p>تُحفظ ملفات PDF التي تستوردها وأغلفتها وموضع القراءة والعلامات والتظليل والكتابة اليدوية والملاحظات والرفوف والإعدادات وإحصاءات القراءة <strong>على جهازك فقط</strong> داخل التخزين الخاص بالتطبيق. ليس لدينا خادم ولا نتلقى هذه المعلومات أبدًا.</p>
 <p>تستخدم ميزة القراءة بصوت عالٍ محرك الكلام المثبت على جهازك، ولا يرسل التطبيق نص الصفحة إلى أي مكان.</p>
-<h2>2. المزامنة مع Google Drive (اختيارية)</h2>
-<p>المزامنة معطّلة حتى تختار <strong>الإعدادات ← المزامنة مع Google Drive ← ربط حساب Google</strong>. عند الربط:</p>
+<h2>2. المزامنة السحابية والنسخ الاحتياطي (اختيارية)</h2>
+<h3>Google Drive</h3>
+<p>المزامنة معطّلة حتى تختار <strong>الإعدادات ← المزامنة السحابية والنسخ الاحتياطي ← اختر مكان المزامنة ← Google Drive</strong>. عند الربط:</p>
 <ul><li>يطلب التطبيق من Google الأذونات التالية:
 <ul><li><code>drive.file</code> – إنشاء وقراءة <strong>الملفات التي ينشئها التطبيق فقط</strong> (مجلد «PDF2Books» وملفات PDF التي يرفعها). لا يمكن للتطبيق رؤية ملفاتك الأخرى.
 </li><li><code>drive.appdata</code> – حفظ ملف واحد (<code>library.json</code>) في مجلد التطبيق المخفي في Drive، يحتوي على معلومات مكتبتك (عناوين الكتب والرفوف ومواضع القراءة والعلامات والتظليل والكتابة اليدوية والملاحظات وإعدادات الكتب وإحصاءات القراءة) لكي تتزامن مع أجهزتك الأخرى.
@@ -77,6 +88,15 @@
 </li><li>تعالج Google هذه البيانات وفق <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.
 </li></ul>
 <p>يلتزم PDF2Books في استخدام المعلومات الواردة من واجهات Google ونقلها بـ <a href="https://developers.google.com/terms/api-services-user-data-policy">سياسة بيانات مستخدمي خدمات Google API</a>، بما في ذلك متطلبات الاستخدام المحدود. لا تُستخدم هذه البيانات إلا لتقديم ميزة المزامنة التي فعّلتها، ولا تُستخدم للإعلانات ولا تُباع ولا يطّلع عليها أحد.</p>
+<h3>مزوّدون آخرون (اختياري)</h3>
+<p>يمكنك بدلًا من Google Drive اختيار Dropbox أو OneDrive أو Nextcloud أو OpenCloud أو ownCloud أو خادم WebDAV آخر أو خادم SFTP أو مجلد على جهازك. يُستخدم واحد فقط في كل مرة، ولا يحدث ذلك إلا بعد أن تربطه من <strong>الإعدادات ← المزامنة السحابية والنسخ الاحتياطي</strong>.</p>
+<ul><li>تنتقل كتبك وملف المكتبة نفسه <strong>مباشرةً من جهازك إلى الخدمة أو الخادم الذي اخترته</strong> عبر اتصال مشفّر (HTTPS أو SSH)، ولا تُرسل إلينا أبدًا.
+</li><li>Dropbox وOneDrive: تسجّل الدخول في صفحة المزوّد نفسه داخل المتصفح؛ لا يرى التطبيق كلمة مرورك ولا يصل إلا إلى «مجلد التطبيق» الخاص به.
+</li><li>بيانات الدخول (كلمات المرور وكلمات مرور التطبيقات ورموز الوصول ومفاتيح SSH ورموز خدمة Cloudflare Access) تُحفظ <strong>على جهازك فقط</strong> مشفّرة بمفتاح محفوظ في Android Keystore، وتُستثنى من النسخ الاحتياطي في Android، ولا تُرسل إلا إلى الخدمة أو الخادم الذي ربطته.
+</li><li>تعالج هذه الخدمات والخوادم بياناتك وفق شروطها وسياسات الخصوصية الخاصة بها (وفي حالة خادمك الخاص، أنت أو مشغّله).
+</li></ul>
+<h3>النسخ الاحتياطية</h3>
+<p>تنشئ ميزة <strong>النسخ الاحتياطي والاستعادة</strong> ملفًا واحدًا يضم معلومات مكتبتك وملفات PDF إن اخترت. أنت تحدد مكان حفظه: ملف على جهازك أو السحابة التي ربطتها. النسخ الأسبوعي التلقائي معطّل حتى تفعّله. تضيف الاستعادة النسخة إلى مكتبتك ولا تحذف شيئًا.</p>
 <h2>3. ما لا نفعله</h2>
 <ul><li>لا إعلانات ولا معرّفات إعلانية.
 </li><li>لا أدوات تحليلات أو تتبع أو تقارير أعطال.
@@ -87,7 +107,7 @@
 <p>إذا كان النسخ الاحتياطي مفعّلًا على جهازك، فقد يضمّن Android بيانات التطبيق في نسخة جهازك الاحتياطية على حساب Google الخاص بك، كما يفعل مع التطبيقات الأخرى. يتحكم في ذلك إعدادات جهازك.</p>
 <h2>5. حذف بياناتك</h2>
 <ul><li><strong>حذف كتاب</strong> في التطبيق: يُزال من جهازك، وإذا كانت المزامنة مفعّلة يُنقل من مجلد Drive إلى سلة المهملات ويُزال من أجهزتك الأخرى.
-</li><li><strong>إلغاء ربط Google</strong> (الإعدادات ← المزامنة مع Google Drive ← إلغاء الربط): يُلغى وصول التطبيق. تبقى ملفاتك في Drive حتى تحذفها.
+</li><li><strong>إلغاء ربط Google</strong> (الإعدادات ← المزامنة السحابية والنسخ الاحتياطي ← قطع الاتصال): يُلغى وصول التطبيق، وينسى التطبيق بيانات دخولك لأي مزوّد. تبقى ملفاتك في السحابة حتى تحذفها.
 </li><li><strong>حذف كل شيء من Drive</strong>: احذف مجلد «PDF2Books»، واحذف بيانات التطبيق المخفية من Google Drive ← الإعدادات ← إدارة التطبيقات ← PDF2Books ← حذف بيانات التطبيق المخفية.
 </li><li><strong>إلغاء تثبيت التطبيق</strong> أو مسح بياناته لإزالة كل شيء من الجهاز.
 </li></ul>
